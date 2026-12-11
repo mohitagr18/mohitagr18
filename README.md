@@ -1,13 +1,13 @@
 ### Mohit Aggarwal
 
-**Principal Data & Systems Architect** · Author of ***Building Safe Agentic AI for Enterprise Systems*** (*Wiley–IEEE Press*)
+**Principal Data & Systems Architect** · Enterprise AI, Distributed Systems & Data Products
 
-I design hardened data infrastructure and governed agentic workflows for regulated enterprise environments—focusing on write-path integrity, deterministic safety boundaries, distributed concurrency, and multimodal retrieval. Previously, I led spatial machine learning engineering for the *ArcGIS API for Python* at Esri (serving 500,000+ developers) and built compliance, pricing, and decision automation platforms across healthcare, insurance, and industrial operations.
+I design hardened data infrastructure, machine learning products, and governed agentic workflows for regulated and high-scale enterprise environments—focusing on write-path integrity, deterministic safety boundaries, distributed concurrency, and multimodal retrieval. Across more than a decade bridging product strategy and systems engineering in healthcare and enterprise tech, I have led spatial ML development for the *ArcGIS API for Python* at **Esri** (serving 500,000+ developers), dynamic pricing and recommendation infrastructure at **Public Storage**, automated quoting and rule engines at **Esurance (Allstate)**, and Six Sigma emissions compliance analytics at **Caterpillar**.
 
 ---
 
-#### 📘 Book & Companion Code
-- **[Building Safe Agentic AI for Enterprise Systems (`@the-write-path-code`)](https://github.com/the-write-path-code)** — 14 runnable production-grade Python repositories covering hybrid & Corrective RAG, multimodal perception contracts, MCP boundaries, idempotency ledgers, optimistic concurrency control (OCC), fail-closed policy gates, and agentic CI/CD.
+#### 🏗️ Enterprise Agentic Reference Architectures
+- **[`@the-write-path-code`](https://github.com/the-write-path-code)** — 14 runnable production-grade Python repositories covering hybrid & Corrective RAG, multimodal perception contracts, MCP boundaries, idempotency ledgers, optimistic concurrency control (OCC), fail-closed policy gates, and agentic CI/CD. *(Proprietary codebase © Mohit Aggarwal — all rights reserved; external reuse prohibited without written Wiley approval.)*
 - **[Interactive Production Architecture Map](https://the-write-path-code.github.io/.github/)** — Trace an end-to-end agent request from user input to an idempotent, race-free committed write.
 
 #### 🔬 Core Focus Areas
